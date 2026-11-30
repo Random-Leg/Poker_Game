@@ -1,6 +1,6 @@
 # LO3: Test results
 
-Supporting detail for `portfolio/LO3.md`. Run with `python3 -m pytest`; coverage with
+Supporting detail for portfolio section 3. Run with `python3 -m pytest`; coverage with
 `python3 -m pytest --cov --cov-branch --cov-report=term-missing`.
 
 ## 1. What was run

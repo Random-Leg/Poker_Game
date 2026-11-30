@@ -48,3 +48,10 @@ __MACOSX/
 # Local environment / logs
 .env
 *.log
+
+# Excluded from the submission
+CHANGELOG.md
+ci/
+cl_entry.tmp
+portfolio/
+REQUIREMENTS_v1.md

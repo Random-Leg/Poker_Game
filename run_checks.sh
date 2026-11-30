@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs the same steps as ci/tests.yml (to become .github/workflows/tests.yml), locally.
+# Runs the same steps as .github/workflows/tests.yml, locally.
 # Any failing test, an invariant violation in a tournament, or total branch
 # coverage below the gate stops the script with a non-zero exit code.
 set -euo pipefail
